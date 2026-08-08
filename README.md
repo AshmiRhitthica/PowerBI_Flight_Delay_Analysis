@@ -25,10 +25,16 @@ It focuses on identifying:
 - **DAX**
 - **Power Query**
 
+## 📁 Dataset
 
-**Dataset Used**
+This project uses the **US Flight Delay and Cancellation Dataset (2019–2023)**.
 
-US Flight Delay and Cancellation Dataset (2019–2023)
+### Dataset Source
+
+- Source: Kaggle
+- Dataset: US Flight Delay and Cancellation Dataset (2019–2023)
+
+The dataset was used for educational and data analysis purposes.
 
 
 # 📊 Dashboard KPIs
